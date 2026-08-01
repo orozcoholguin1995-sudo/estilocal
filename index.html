@@ -226,37 +226,122 @@
       background: #5f4f36;
     }
 
+    /* POLÍTICAS */
+    .policies-section {
+      padding: 4rem 2rem;
+      background: white;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .policy {
+      margin-bottom: 4rem;
+      padding-bottom: 3rem;
+      border-bottom: 0.5px solid #e0e0e0;
+    }
+
+    .policy:last-child {
+      border-bottom: none;
+    }
+
+    .policy h2 {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: #2c2c2c;
+    }
+
+    .policy h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 1.5rem;
+      margin-bottom: 0.8rem;
+      color: #2c2c2c;
+    }
+
+    .policy p {
+      margin-bottom: 1rem;
+      line-height: 1.8;
+      text-align: justify;
+    }
+
+    .policy ul {
+      margin-left: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .policy li {
+      margin-bottom: 0.8rem;
+      line-height: 1.7;
+    }
+
+    .policy ol {
+      margin-left: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .policy ol li {
+      margin-bottom: 1rem;
+      line-height: 1.7;
+    }
+
+    .policy-intro {
+      background: #f5f5f5;
+      padding: 1.5rem;
+      border-left: 4px solid #7c6b4a;
+      margin-bottom: 1.5rem;
+      border-radius: 4px;
+    }
+
+    .highlight-box {
+      background: #fff3cd;
+      padding: 1rem;
+      border-left: 4px solid #ffc107;
+      margin: 1.5rem 0;
+      border-radius: 4px;
+    }
+
+    .error-box {
+      background: #ffebee;
+      padding: 1rem;
+      border-left: 4px solid #f44336;
+      margin: 1.5rem 0;
+      border-radius: 4px;
+    }
+
     footer {
-      background: #1a1a1a;
-      color: #999;
-      padding: 3rem 2rem;
+      background: #e3f2fd;
+      color: #2c2c2c;
+      padding: 2rem;
       text-align: center;
       font-size: 14px;
-      border-top: 0.5px solid #333;
+      border-top: 0.5px solid #90caf9;
     }
 
     .footer-links {
       display: flex;
       justify-content: center;
-      gap: 2rem;
-      margin-bottom: 1.5rem;
+      gap: 1.5rem;
+      margin-bottom: 1rem;
       flex-wrap: wrap;
     }
 
     .footer-links a {
-      color: #999;
+      color: #2c2c2c;
       text-decoration: none;
+      font-weight: 500;
       transition: color 0.2s;
     }
 
     .footer-links a:hover {
-      color: white;
+      color: #1976d2;
     }
 
     .contact-info {
       margin-top: 1rem;
       padding-top: 1rem;
-      border-top: 0.5px solid #333;
+      border-top: 0.5px solid #90caf9;
+      font-size: 12px;
     }
 
     @media (max-width: 768px) {
@@ -279,6 +364,15 @@
       .categories h2 {
         font-size: 24px;
       }
+
+      .policy h2 {
+        font-size: 20px;
+      }
+
+      .footer-links {
+        gap: 1rem;
+        font-size: 12px;
+      }
     }
   </style>
 </head>
@@ -286,13 +380,14 @@
   <header>
     <div class="logo">ESTILO<span>MBIA</span></div>
     <nav>
+      <a href="#inicio">Inicio</a>
       <a href="#productos">Productos</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#politicas">Políticas</a>
       <a href="#carrito" style="color: #7c6b4a; font-weight: 600;"><i class="fas fa-shopping-bag"></i></a>
     </nav>
   </header>
 
-  <section class="hero">
+  <section class="hero" id="inicio">
     <h1>Tu estilo, nuestros accesorios</h1>
     <p>Mascarillas, gafas, cosméticos y todo lo que necesitas para completar tu look</p>
     <a href="#productos" class="hero-cta">Ver productos</a>
@@ -347,18 +442,147 @@
   <section class="cta-section">
     <h2>¿Listo para descubrir?</h2>
     <p>Explora nuestra colección completa de accesorios y complementos</p>
-    <a href="#carrito" class="cta-button">Comprar ahora</a>
+    <a href="#productos" class="cta-button">Comprar ahora</a>
   </section>
 
-  <footer id="contacto">
+  <!-- POLÍTICAS -->
+  <section class="policies-section" id="politicas">
+    
+    <!-- POLÍTICA DE PRIVACIDAD -->
+    <div class="policy">
+      <h2>Política de Privacidad</h2>
+      <div class="policy-intro">
+        <p>Esta Política de privacidad describe cómo Estilocal recopila, utiliza y divulga su información personal al visitar o utilizar nuestros servicios, al realizar una compra o al comunicarse con nosotros.</p>
+      </div>
+
+      <h3>Cambios en la presente Política de privacidad</h3>
+      <p>Esta Política de privacidad se podrá actualizar puntualmente para reflejar cambios en nuestras prácticas o por cualesquiera otras razones operativas, legales o normativas.</p>
+
+      <h3>Recopilación y utilización de su información personal</h3>
+      <p>Para prestar los Servicios, recopilamos información personal sobre usted de una variedad de fuentes. La información que recopilamos y utilizamos varía en función de cómo interactúa con nosotros.</p>
+
+      <h3>Información personal que recopilamos</h3>
+      <ul>
+        <li><strong>Detalles de contacto:</strong> incluye su nombre, dirección, número de teléfono y correo electrónico.</li>
+        <li><strong>Información del pedido:</strong> incluye su nombre, dirección de facturación, dirección de envío, confirmación de pago.</li>
+        <li><strong>Información de la cuenta:</strong> incluye su nombre de usuario, contraseña y otra información de seguridad.</li>
+        <li><strong>Información de atención al cliente:</strong> información que usted incluye en comunicaciones con nosotros.</li>
+      </ul>
+
+      <h3>Utilización de su información personal</h3>
+      <ul>
+        <li><strong>Prestación de servicios:</strong> procesamiento de pagos, preparación de pedidos, notificaciones de cuenta y transacciones.</li>
+        <li><strong>Marketing y publicidad:</strong> comunicaciones promocionales, anuncios personalizados.</li>
+        <li><strong>Seguridad y prevención de fraude:</strong> detección de actividades fraudulentas o maliciosas.</li>
+      </ul>
+    </div>
+
+    <!-- TÉRMINOS Y CONDICIONES -->
+    <div class="policy">
+      <h2>Términos y Condiciones del Servicio</h2>
+      <div class="policy-intro">
+        <p>Al acceder a nuestra tienda y realizar una compra en Estilocal, aceptas los siguientes términos y condiciones.</p>
+      </div>
+
+      <h3>1. Edad mínima</h3>
+      <p>Debes ser mayor de edad o tener autorización de un adulto responsable para hacer una compra.</p>
+
+      <h3>2. Veracidad de datos</h3>
+      <p>Te comprometes a proporcionar información veraz y completa al momento de la compra. Cualquier información falsa puede resultar en la cancelación del pedido.</p>
+
+      <h3>3. Contra entrega</h3>
+      <p>Aceptas que realizar un pedido bajo esta modalidad implica un compromiso de pago al momento de la entrega del producto.</p>
+
+      <h3>4. Disponibilidad</h3>
+      <p>Nos reservamos el derecho de cancelar pedidos si el producto se encuentra agotado o hay errores en el inventario. En caso de cancelación, la compra será reembolsada en su totalidad.</p>
+
+      <h3>5. Propiedad intelectual</h3>
+      <p>Todo el contenido de la tienda (fotos, textos, logos, diseños) pertenece a Estilocal y está protegido por derechos de autor. No puede ser usado sin autorización previa escrita.</p>
+
+      <h3>6. Modificaciones</h3>
+      <p>Podemos actualizar estos términos sin previo aviso. Se recomienda revisar los términos antes de cada compra. El uso continuado constituye aceptación de los nuevos términos.</p>
+    </div>
+
+    <!-- POLÍTICA DE ENVÍO -->
+    <div class="policy">
+      <h2>Política de Envío</h2>
+      <div class="policy-intro">
+        <p>En Estilocal, nos comprometemos a entregar tus productos de forma rápida, segura y confiable en todo el territorio colombiano.</p>
+      </div>
+
+      <h3>Método de envío</h3>
+      <p>Utilizamos servicios de mensajería certificados y entregamos mediante la modalidad de <strong>Pago Contra Entrega</strong>, lo que significa que pagas en el momento en que recibes tu producto.</p>
+
+      <h3>Tiempos de entrega</h3>
+      <ul>
+        <li><strong>Ciudades principales:</strong> 3 a 7 días hábiles.</li>
+        <li><strong>Otras ciudades y municipios:</strong> 5 a 10 días hábiles.</li>
+      </ul>
+
+      <h3>Costos de envío</h3>
+      <p>El costo de envío se especifica al momento de realizar el pedido. En algunos casos, puede estar incluido en el valor del producto. Los costos varían según la ubicación, peso y dimensiones del paquete.</p>
+
+      <div class="highlight-box">
+        <strong>⚠️ Importante:</strong>
+        <ul>
+          <li>Debes asegurar que la dirección esté correctamente escrita y que haya alguien disponible para recibir.</li>
+          <li>Si rechazas el paquete sin motivo válido, podrías quedar inhabilitado para futuras compras.</li>
+        </ul>
+      </div>
+
+      <h3>Seguimiento del pedido</h3>
+      <p>Enviaremos la información de seguimiento a tu correo electrónico o WhatsApp una vez que tu pedido haya sido despachado. Con este número podrás conocer la ubicación de tu paquete en tiempo real.</p>
+    </div>
+
+    <!-- POLÍTICA DE DEVOLUCIÓN -->
+    <div class="policy">
+      <h2>Política de Devolución</h2>
+      <div class="policy-intro">
+        <p>En Estilocal, queremos que estés 100% satisfecho con tu compra. Si tu producto presenta defectos de fábrica o llegó en mal estado, puedes solicitar una devolución o cambio.</p>
+      </div>
+
+      <h3>Condiciones para aplicar a una devolución o reembolso</h3>
+      <ul>
+        <li>El reclamo debe hacerse dentro de los <strong>3 días hábiles</strong> posteriores a la entrega.</li>
+        <li>El producto debe estar <strong>en las mismas condiciones</strong>: sin uso, con etiquetas y empaque original.</li>
+        <li>Debes enviar evidencia (fotos o video) del defecto al correo <strong>oroj07106@gmail.com</strong></li>
+      </ul>
+
+      <div class="error-box">
+        <strong>❌ No aceptamos devoluciones en estos casos:</strong>
+        <ul>
+          <li>Si el producto fue usado o manipulado incorrectamente.</li>
+          <li>Por cambio de opinión después de recibir el producto.</li>
+          <li>Si rechazas el paquete sin razón válida.</li>
+        </ul>
+      </div>
+
+      <h3>Proceso de devolución</h3>
+      <ol>
+        <li>Envía un correo a <strong>oroj07106@gmail.com</strong> con asunto: "Devolución + número de pedido". Incluye fotos o video del defecto.</li>
+        <li>Espera aprobación en 24 a 48 horas hábiles.</li>
+        <li>Una vez aprobado, recibirás instrucciones detalladas para la devolución.</li>
+        <li>El reembolso será procesado en <strong>7 a 10 días hábiles</strong>, dependiendo del método de pago.</li>
+      </ol>
+
+      <div class="highlight-box">
+        <strong>⏰ Plazo importante:</strong> Las solicitudes deben presentarse dentro de <strong>3 días hábiles</strong> posteriores a la entrega.
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
     <div class="footer-links">
-      <a href="#terminos">Términos y condiciones</a>
-      <a href="#privacidad">Política de privacidad</a>
-      <a href="#devolucion">Devoluciones</a>
+      <a href="#inicio">Inicio</a>
+      <a href="#politicas">Política de privacidad</a>
+      <a href="#politicas">Tyc</a>
+      <a href="#politicas">Política de envío</a>
+      <a href="#politicas">Política de devolución</a>
     </div>
     <div class="contact-info">
-      <p>📧 contacto@estilombia.co | 📱 +57 300 XXX XXXX</p>
-      <p style="margin-top: 1rem; font-size: 12px;">© 2024 ESTILOMBIA. Todos los derechos reservados.</p>
+      <p>📧 contacto@estilocal.co | 📧 oroj07106@gmail.com | 📱 +57 300 XXX XXXX</p>
+      <p style="margin-top: 1rem; font-size: 12px;">© 2024 ESTILOCAL. Todos los derechos reservados.</p>
     </div>
   </footer>
 </body>
